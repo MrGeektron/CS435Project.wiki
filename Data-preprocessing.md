@@ -11,7 +11,7 @@ The inputs are:
 
 As opioids and non-opioids are not databases from the same source the parsing is not the same, but I merged both into the same program. Therefore, there is an argument to tell if we are processing opioids or non-opioids.
 
-`args: <database_path> <opioid|nonopioid> <<output_path>  `  
+`args: <database_path> <opioid|nonopioid> <<output_path>>  `  
 `     1º arg > database_path: path for the medicaid database  `  
 `     2º arg > opioid or nonopioid: the name of the folder containing all csv of each class must match these two names, and is also use for the output folder in case it is not specified`  
 `     3º arg > output_path: optional argument for the output folder name/location`  
