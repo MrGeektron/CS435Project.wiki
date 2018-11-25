@@ -16,3 +16,9 @@ As opioids and non-opioids are not databases from the same source the parsing is
 `     2º arg > opioid or nonopioid: the name of the folder containing all csv of each class must match these two names, and is also use for the output folder in case it is not specified`  
 `     3º arg > output_path: optional argument for the output folder name/location`  
 `e.g: "medicaid_2018_CO.csv opioid" will create a file under "medicaid_opioids" with all the opioids contained in the medicaid_2018_CO.`
+
+
+To simplify argument handling the directories are included in the code, so instead of doing:  
+`res/input/database nonopioid state`  
+use:  
+`database nonopioid state `  
